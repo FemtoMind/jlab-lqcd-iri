@@ -30,6 +30,7 @@ API_CONFIG = {
     "description": description,
     "version": API_VERSION,
     "docs_url": f"/{API_URL}",
+    "redoc_url": None,
     "openapi_url": f"/{API_URL}/openapi.json",
     "contact": {"name": "Jefferson Lab LQCD", "url": "https://lqcd.jlab.org/"},
     "terms_of_service": "https://lqcd.jlab.org/",
